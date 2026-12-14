@@ -10,4 +10,4 @@ You can download my CV as a PDF file:
 
 [Download CV (PDF)](/files/Academic_CV_dec26.pdf)
 
-*Last updated: 28/05/2026*
+*Last updated: 14/12/2026*
